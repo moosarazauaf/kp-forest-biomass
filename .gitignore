@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.log
+outputs/grid_250m.csv
+outputs/grid_parts/
